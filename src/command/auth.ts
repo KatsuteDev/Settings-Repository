@@ -23,7 +23,7 @@ import * as config from "../config";
 import * as logger from "../logger";
 import * as extension from "../extension";
 import { CommandQuickPickItem } from "../lib/quickpick";
-import { simpleGit } from "simple-git";
+import { SimpleGit, simpleGit } from "simple-git";
 
 //
 
@@ -105,7 +105,7 @@ export const authenticate: () => Promise<void> = async () => {
                     .then(() => {
                         logger.info(`Credentials are valid for ${repo}`);
                     })
-                    .catch(e => {
+                    .catch((e: any) => {
                         logger.error(`Failed to verify credentials for ${repo}:\n ${mask(String(e?.message ?? e), cred)}`, true);
                         return e;
                     });
