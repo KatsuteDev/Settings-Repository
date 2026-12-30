@@ -97,6 +97,7 @@ Use `Settings Repository: Export Settings` to export settings to a zip file and 
 
 <div align="right"><a href="#top"><code>▲</code></a></div>
 
+<!-- AI -->
 ## &nbsp;
 
 ### AI Disclosure
@@ -112,6 +113,7 @@ Use `Settings Repository: Export Settings` to export settings to a zip file and 
 - Under our interpretation of the [GPL v2.0](https://github.com/KatsuteDev/Settings-Repository/blob/main/LICENSE), any use of this project, including code generation and model training, is subject to its terms.
 - The GPL v2.0 is an open source license. Any derivative work must also be open source, with its full source code released under the GPL v2.0 or a compatible license.
 - This notice is part of the project's license terms and must be kept intact.
+<!-- /AI -->
 
 <div align="right"><a href="#top"><code>▲</code></a></div>
 
