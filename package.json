@@ -163,7 +163,7 @@
         "glob": "14.0.6",
         "rimraf": "6.1.4",
         "simple-git": "4.1.0",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
     },
     "overrides": {
         "@vscode/vsce": {
