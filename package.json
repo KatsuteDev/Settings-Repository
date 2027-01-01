@@ -162,7 +162,7 @@
         "esbuild": "0.28.2",
         "glob": "14.0.6",
         "rimraf": "6.1.4",
-        "simple-git": "4.1.0",
+        "simple-git": "4.3.0",
         "typescript": "7.0.2"
     },
     "overrides": {
