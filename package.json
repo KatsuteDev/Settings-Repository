@@ -160,7 +160,7 @@
         "@vscode/vsce": "4.1.1",
         "adm-zip": "0.6.1",
         "esbuild": "0.28.2",
-        "glob": "14.0.6",
+        "glob": "15.0.19",
         "rimraf": "6.1.4",
         "simple-git": "4.1.0",
         "typescript": "7.0.2"
