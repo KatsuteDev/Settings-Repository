@@ -11,7 +11,7 @@
     "version": "2.0.4",
     "private": true,
     "engines": {
-        "vscode": "^1.148.0"
+        "vscode": "^1.150.0"
     },
     "capabilities": {
         "untrustedWorkspaces": {
@@ -155,15 +155,15 @@
     },
     "homepage": "https://github.com/KatsuteDev/Settings-Repository#readme",
     "devDependencies": {
-        "@types/node": "26.6.11",
-        "@types/vscode": "1.146.0",
+        "@types/node": "26.6.12",
+        "@types/vscode": "1.150.0",
         "@vscode/vsce": "4.1.1",
-        "adm-zip": "0.6.1",
+        "adm-zip": "0.7.2",
         "esbuild": "0.28.2",
-        "glob": "14.0.6",
-        "rimraf": "6.1.4",
-        "simple-git": "4.1.0",
-        "typescript": "7.0.2"
+        "glob": "15.0.21",
+        "rimraf": "6.1.7",
+        "simple-git": "4.3.0",
+        "typescript": "7.1.2"
     },
     "overrides": {
         "@vscode/vsce": {
